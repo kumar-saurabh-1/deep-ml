@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:43:19.969Z",
+  "generated_at": "2026-12-05T07:10:28.886Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -24,6 +24,19 @@
       "path": "intuition/the-billionaire-the-billionaire",
       "first_solved_at": "2026-12-05T06:43:19.188Z",
       "last_pushed_at": "2026-12-05T06:43:19.188Z",
+      "language": "python",
+      "lines": 11
+    },
+    "intuition:how-spread-out": {
+      "kind": "intuition",
+      "id": "how-spread-out",
+      "title": "How spread out?",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/how-spread-out",
+      "path": "intuition/how-spread-out-how-spread-out",
+      "first_solved_at": "2026-12-05T07:10:28.097Z",
+      "last_pushed_at": "2026-12-05T07:10:28.097Z",
       "language": "python",
       "lines": 11
     }
