@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 0 problems · 0 labs · 1 math · 4 intuition
+**6** solved · 1 problems · 0 labs · 1 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://kumar-saurabh-1.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [SELECT all rows](https://www.deep-ml.com/problems/1101) | easy | 2026-12-30 | [solution](problems/1101-select-all-rows) |
 
 ## Math
 
