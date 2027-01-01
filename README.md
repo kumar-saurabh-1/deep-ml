@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**9** solved · 4 problems · 0 labs · 1 math · 4 intuition
+**10** solved · 5 problems · 0 labs · 1 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [First Look at a Table: Shape, Types, Missing Values and Unique Counts](https://www.deep-ml.com/problems/2319) | easy | 2026-12-31 | [solution](problems/2319-first-look-at-a-table-shape-types-missing-values-and-unique-counts) |
 | [SELECT all rows](https://www.deep-ml.com/problems/1101) | easy | 2026-12-30 | [solution](problems/1101-select-all-rows) |
 | [Select Rows and Columns with Boolean Masks](https://www.deep-ml.com/problems/2320) | easy | 2026-12-31 | [solution](problems/2320-select-rows-and-columns-with-boolean-masks) |
+| [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2027-01-01 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
 
 ## Math
 
